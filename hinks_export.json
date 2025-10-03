@@ -1,0 +1,28 @@
+{
+   "tab" : 0,
+   "filter" : 1,
+   "folder" : "--Show Folder--",
+   "schedules" : [
+      {
+         "d" : "SUNDAY"
+      },
+      {
+         "d" : "MONDAY"
+      },
+      {
+         "d" : "TUESDAY"
+      },
+      {
+         "d" : "WEDNESDAY"
+      },
+      {
+         "d" : "THURSDAY"
+      },
+      {
+         "d" : "FRIDAY"
+      },
+      {
+         "d" : "SATURDAY"
+      }
+   ]
+}
